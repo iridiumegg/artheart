@@ -110847,6 +110847,192 @@
       "parse_confidence": 1.0,
       "gallery_title": "CBMAA Gallery",
       "gmail_msg_id": "<96621799.115.1797782417836@WebCTRL.nwacc.arvest.com>"
+    },
+    {
+      "location_path": "LVL 4 Mech Room (Level +3) / LVL 4 Mech Room / AHU / AHU-22 (Loading Dock)",
+      "generated_at": "2026-12-20T12:00:07",
+      "readings": [
+        {
+          "zone": "AHU 2 (Gallery 8a)",
+          "rh": 50.0,
+          "rh_ts": null,
+          "temp_f": 71.0
+        },
+        {
+          "zone": "AHU 4 (Vault)",
+          "rh": 49.0,
+          "rh_ts": null,
+          "temp_f": 69.0
+        },
+        {
+          "zone": "AHU 13 (Gallery 3/4)",
+          "rh": 46.1,
+          "rh_ts": null,
+          "temp_f": 69.2
+        },
+        {
+          "zone": "AHU 14 (5 Bridge S)",
+          "rh": 47.6,
+          "rh_ts": null,
+          "temp_f": 70.2
+        },
+        {
+          "zone": "AHU 15 (Gallery 5 East Box)",
+          "rh": 51.3,
+          "rh_ts": null,
+          "temp_f": 70.2
+        },
+        {
+          "zone": "AHU 19 (Gallery 6 S)",
+          "rh": 49.4,
+          "rh_ts": null,
+          "temp_f": 71.2
+        },
+        {
+          "zone": "AHU-18 (Gallery 6 N)",
+          "rh": 52.1,
+          "rh_ts": null,
+          "temp_f": 69.0
+        },
+        {
+          "zone": "AHU 11 (Gallery 2)",
+          "rh": 50.2,
+          "rh_ts": null,
+          "temp_f": 70.8
+        },
+        {
+          "zone": "ERU A7-1",
+          "rh": 48.9,
+          "rh_ts": null,
+          "temp_f": 70.1
+        },
+        {
+          "zone": "ERU A7-2",
+          "rh": 48.9,
+          "rh_ts": null,
+          "temp_f": 70.2
+        },
+        {
+          "zone": "ERU-A9-2",
+          "rh": 48.6,
+          "rh_ts": null,
+          "temp_f": 71.4
+        },
+        {
+          "zone": "AHU A8-1",
+          "rh": 49.0,
+          "rh_ts": null,
+          "temp_f": 69.1
+        },
+        {
+          "zone": "Crac 5A (S Temp Exhibit)",
+          "rh": 49.4,
+          "rh_ts": null,
+          "temp_f": 70.8
+        },
+        {
+          "zone": "Crac 5B (S Temp Exhibit)",
+          "rh": 49.2,
+          "rh_ts": null,
+          "temp_f": 69.4
+        }
+      ],
+      "parse_confidence": 1.0,
+      "gallery_title": "CBMAA Gallery",
+      "gmail_msg_id": "<2050537927.117.1797789608595@WebCTRL.nwacc.arvest.com>"
+    },
+    {
+      "location_path": "LVL 4 Mech Room (Level +3) / LVL 4 Mech Room / AHU / AHU-22 (Loading Dock)",
+      "generated_at": "2026-12-20T14:00:15",
+      "readings": [
+        {
+          "zone": "AHU 2 (Gallery 8a)",
+          "rh": 50.0,
+          "rh_ts": null,
+          "temp_f": 71.0
+        },
+        {
+          "zone": "AHU 4 (Vault)",
+          "rh": 49.0,
+          "rh_ts": null,
+          "temp_f": 69.0
+        },
+        {
+          "zone": "AHU 13 (Gallery 3/4)",
+          "rh": 47.1,
+          "rh_ts": null,
+          "temp_f": 69.0
+        },
+        {
+          "zone": "AHU 14 (5 Bridge S)",
+          "rh": 43.9,
+          "rh_ts": null,
+          "temp_f": 70.2
+        },
+        {
+          "zone": "AHU 15 (Gallery 5 East Box)",
+          "rh": 48.0,
+          "rh_ts": null,
+          "temp_f": 71.2
+        },
+        {
+          "zone": "AHU 19 (Gallery 6 S)",
+          "rh": 50.1,
+          "rh_ts": null,
+          "temp_f": 71.2
+        },
+        {
+          "zone": "AHU-18 (Gallery 6 N)",
+          "rh": 51.8,
+          "rh_ts": null,
+          "temp_f": 69.0
+        },
+        {
+          "zone": "AHU 11 (Gallery 2)",
+          "rh": 50.0,
+          "rh_ts": null,
+          "temp_f": 70.8
+        },
+        {
+          "zone": "ERU A7-1",
+          "rh": 49.4,
+          "rh_ts": null,
+          "temp_f": 69.5
+        },
+        {
+          "zone": "ERU A7-2",
+          "rh": 49.8,
+          "rh_ts": null,
+          "temp_f": 69.6
+        },
+        {
+          "zone": "ERU-A9-2",
+          "rh": 48.3,
+          "rh_ts": null,
+          "temp_f": 71.0
+        },
+        {
+          "zone": "AHU A8-1",
+          "rh": 49.0,
+          "rh_ts": null,
+          "temp_f": 69.2
+        },
+        {
+          "zone": "Crac 5A (S Temp Exhibit)",
+          "rh": 50.0,
+          "rh_ts": null,
+          "temp_f": 70.7
+        },
+        {
+          "zone": "Crac 5B (S Temp Exhibit)",
+          "rh": 50.2,
+          "rh_ts": null,
+          "temp_f": 69.2
+        }
+      ],
+      "parse_confidence": 1.0,
+      "gallery_title": "CBMAA Gallery",
+      "gmail_msg_id": "<1290764424.119.1797796816225@WebCTRL.nwacc.arvest.com>"
     }
   ]
 }
